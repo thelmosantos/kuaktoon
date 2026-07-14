@@ -1,0 +1,26 @@
+Claro. Aquí tienes el desglose por sección de la página:
+
+Header / banner
+Bloque principal: ancho completo
+Recomendado: 1600 × 900 px
+Intro (3 columnas)
+Cada caja ocupa 1/3 del ancho de la fila
+Recomendado por caja: 1200 × 800 px
+Si quieres algo más compacto: 800 × 500 px
+Portfolio
+Cada tarjeta ocupa 1/3 del ancho de la fila
+Recomendado por imagen: 1200 × 800 px
+Blog
+Cada artículo ocupa 1/2 del ancho de la fila
+Recomendado por imagen: 1400 × 900 px
+Footer
+Sección grande de contenido
+Imagen destacada del bloque: 1400 × 900 px
+Si es una imagen pequeña de soporte, 800 × 500 px
+Imagen destacada dentro de cada card
+Debe ocupar casi todo el ancho de la card
+Recomendado: 1200 × 800 px
+Imagen general de fondo / hero
+Recomendado: 1600 × 900 px
+Si quieres, el siguiente paso es hacerte una lista aún más concreta con:
+
